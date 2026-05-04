@@ -1,0 +1,54 @@
+.af-hidden {
+  display: none !important;
+}
+
+.af-blurred {
+  filter: blur(7px) grayscale(0.8) !important;
+  opacity: 0.22 !important;
+  transition: filter 0.2s ease, opacity 0.2s ease;
+}
+
+.af-blurred:hover {
+  filter: none !important;
+  opacity: 1 !important;
+}
+
+.af-score-badge {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 999999;
+  padding: 5px 8px;
+  border-radius: 999px;
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  color: white;
+  background: #222;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.45);
+  pointer-events: none;
+}
+
+.af-score-badge.af-pass {
+  background: #087d3f;
+}
+
+.af-score-badge.af-fail {
+  background: #b00020;
+}
+
+#af-status-panel {
+  position: fixed;
+  right: 14px;
+  bottom: 14px;
+  z-index: 2147483647;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: rgba(10, 10, 10, 0.88);
+  color: #fff;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  box-shadow: 0 8px 28px rgba(0,0,0,.35);
+  pointer-events: none;
+}

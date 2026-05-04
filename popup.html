@@ -1,0 +1,63 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Animated Filter</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <h1>Animated Filter</h1>
+      <p>Show mostly animated YouTube content.</p>
+    </header>
+
+    <label class="row switch-row">
+      <span>Enable filter</span>
+      <input id="enabled" type="checkbox" />
+    </label>
+
+    <label>
+      Filter strength
+      <select id="mode">
+        <option value="loose">Loose</option>
+        <option value="balanced">Balanced</option>
+        <option value="strict">Strict</option>
+        <option value="whitelist">Whitelist only</option>
+      </select>
+    </label>
+
+    <label>
+      Non-animated videos
+      <select id="displayMode">
+        <option value="hide">Hide</option>
+        <option value="blur">Blur</option>
+      </select>
+    </label>
+
+    <label class="row switch-row">
+      <span>Show score badges</span>
+      <input id="showBadges" type="checkbox" />
+    </label>
+
+    <label class="row switch-row">
+      <span>Show status panel</span>
+      <input id="showStatus" type="checkbox" />
+    </label>
+
+    <label>
+      Extra allowed keywords
+      <textarea id="customAllow" placeholder="e.g. webtoon, cartoon network, blender"></textarea>
+    </label>
+
+    <label>
+      Extra blocked keywords
+      <textarea id="customBlock" placeholder="e.g. podcast, vlog, reaction"></textarea>
+    </label>
+
+    <button id="save">Save settings</button>
+    <p id="status"></p>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
